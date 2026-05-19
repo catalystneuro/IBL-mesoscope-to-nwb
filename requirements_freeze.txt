@@ -62,7 +62,7 @@ iblatlas==0.10.0
 ibllib==3.4.3
 iblqt==0.8.2
 iblutil==1.20.0
-idna==3.11
+idna==3.15
 imagecodecs==2025.11.11
 ImageIO==2.37.2
 importlib_metadata @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_importlib-metadata_1747934053/work
