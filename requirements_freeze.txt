@@ -140,7 +140,7 @@ propcache==0.4.1
 psutil==7.1.2
 Psychofit==1.0.0.post0
 pure_eval @ file:///home/conda/feedstock_root/build_artifacts/pure_eval_1733569405015/work
-pyarrow==22.0.0
+pyarrow==23.0.1
 pycodestyle==2.14.0
 pycparser==2.23
 pycryptodomex==3.23.0
