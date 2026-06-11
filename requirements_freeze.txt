@@ -198,7 +198,7 @@ tensorstore==0.1.79
 threadpoolctl==3.6.0
 tifffile==2025.10.16
 toolz==1.1.0
-torch==2.9.1
+torch==2.12.0
 torchvision==0.24.1
 tornado @ file:///D:/bld/tornado_1756854854126/work
 tqdm==4.67.1
