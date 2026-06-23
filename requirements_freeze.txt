@@ -145,7 +145,7 @@ pycodestyle==2.14.0
 pycparser==2.23
 pycryptodomex==3.23.0
 pydantic==2.12.3
-pydantic-settings==2.12.0
+pydantic-settings==2.14.2
 pydantic_core==2.41.4
 pyflakes==3.4.0
 Pygments @ file:///home/conda/feedstock_root/build_artifacts/pygments_1750615794071/work
